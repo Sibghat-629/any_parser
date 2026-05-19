@@ -1,0 +1,8 @@
+crewai>=0.100.1
+anyparser-core>=1.0.1
+fastapi
+uvicorn
+python-multipart
+python-dotenv
+llama-parse
+docling

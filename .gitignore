@@ -1,0 +1,21 @@
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+env/
+venv/
+ENV/
+.env
+.env.local
+
+# Node/React dependencies
+node_modules/
+dist/
+build/
+.eslintcache
+
+# Studio artifacts & logs
+studio/backend/studio_history.json
+studio/backend/anyparser_studio_uploads/
+.DS_Store
+Thumbs.db
